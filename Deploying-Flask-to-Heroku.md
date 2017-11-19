@@ -19,6 +19,12 @@
     The project folder ends up looking like this.
     ![Project folder](https://www.dropbox.com/s/furfszhwt8cst2a/learning-flask.png?raw=1)
 
+4. Add a text file named **runtime.txt** with this line. This will tell Heroku what Python version to use.
+    
+    ````
+    python-2.7.14
+    ````
+
 4. Use Git to commit all changes 
 
     ```bash
@@ -29,7 +35,7 @@
 5. Create a new subdomain on Heroku for the app:
 
     ```bash
-    $ heroku create
+    $ heroku create --buildpack heroku/python
     ```
 
 6. Add a Postgres database to your production app
